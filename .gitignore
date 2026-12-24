@@ -1,0 +1,6 @@
+# csp-prom-lint (sanne-n-renard) local ignores
+.idea/
+.env.*.local
+node_modules/
+dist/
+.DS_Store
