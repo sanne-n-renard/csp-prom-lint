@@ -1,0 +1,1 @@
+Lints Content-Security-Policy rules from a TOML config for tunneled web apps and writes Prometheus gauge metrics via atomic temp file rename.
